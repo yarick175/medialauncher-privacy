@@ -1,2 +1,4 @@
-# medialauncher-privacy
-Privacy Policy for the MediaLauncher Android TV application
+# MIR TV privacy
+
+The current privacy policy is published at https://mirtvads.com/legal/privacy.
+The former GitHub Pages policy URL redirects there.
